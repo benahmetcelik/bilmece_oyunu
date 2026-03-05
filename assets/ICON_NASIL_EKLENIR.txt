@@ -1,0 +1,20 @@
+UYGULAMA İKONU NEREYE KONUR?
+================================
+
+1) İkon dosyanı bu klasörün içine şu isimle koy:
+   app_icon.png
+
+2) Önerilen boyut: 1024x1024 piksel (PNG, şeffaf arka plan olabilir).
+
+3) Proje kökünde (bilmece_oyunu klasöründe) terminalde şu komutu çalıştır:
+   dart run flutter_launcher_icons
+
+   Bu komut iOS ve Android için gerekli tüm ikon boyutlarını otomatik üretir.
+
+4) Uygulamayı yeniden derleyip telefona yükle:
+   flutter run -d <cihaz_id>
+
+Klasör yapısı:
+  bilmece_oyunu/
+    assets/
+      app_icon.png   <-- İkonunu buraya koy
